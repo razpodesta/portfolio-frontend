@@ -1,0 +1,1030 @@
+{
+  "header": {
+    "talk": "Vamos Conversar",
+    "tagline": "Arquiteto de Soluções Criativas e Inteligentes",
+    "personal_portfolio": "Portfólio Pessoal",
+    "job_title": "Portfólio de Projetos, Internacionalizado, Visão Holística",
+    "mobile_title": "Portfólio de Raz Podestá",
+    "mobile_subtitle": "Website Pessoal"
+  },
+  "nav-links": {
+    "nav_links": {
+      "curriculum": "Resume",
+      "sobre_mi": "About Me",
+      "quien_soy": "Who I Am",
+      "mision_vision": "Mission & Vision",
+      "proyectos": "Projects",
+      "cocreacion": "Co-creation",
+      "historia": "History",
+      "servicios": "Services",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "blog": "Blog",
+      "contacto": "Contact",
+      "contacto_directo": "Direct Contact",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "nextjs": "Next.js",
+      "react": "React",
+      "tailwind_css": "Tailwind CSS",
+      "svelte": "Svelte",
+      "nodejs": "Node.js",
+      "nestjs": "NestJS",
+      "databases": "Databases",
+      "ecommerce": "E-commerce",
+      "shopify": "Shopify",
+      "woocommerce": "WooCommerce",
+      "prestashop": "PrestaShop",
+      "vtex": "VTEX",
+      "seo_positioning": "SEO Positioning",
+      "paid_traffic": "Paid Traffic",
+      "google_ads": "Google Ads",
+      "meta_ads": "Meta Ads",
+      "whatsapp_ads": "WhatsApp Ads",
+      "tiktok_ads": "TikTok Ads",
+      "spotify_ads": "Spotify Ads",
+      "custom_solutions": "Custom Solutions",
+      "terminos_servicio": "Terms of Service",
+      "politica_privacidad": "Privacy Policy",
+      "branding_marca": "Brand Identity",
+      "creacion_contenidos": "Content Creation",
+      "imagenes": "Images",
+      "videos": "Videos",
+      "musica": "Music",
+      "jingles": "Jingles",
+      "web_components": "Web Components",
+      "styling_strategies": "Styling Strategies",
+      "nx_monorepo": "Nx Monorepo",
+      "postgresql": "PostgreSQL",
+      "mongodb": "MongoDB",
+      "sistema_de_diseno": "Design System",
+      "recursos": "Resources",
+      "lucide_icons": "Lucide Icons",
+      "tech_icons": "Tech Stack",
+      "landing_pages": "CRO Landing Pages",
+      "fashion_wear": "Luxury Fashion",
+      "showrooms": "Corp. Showrooms",
+      "hospitality": "Hospitality & Booking",
+      "communities": "Communities",
+      "ngo": "NGOs & Impact",
+      "portfolios": "Creative Portfolios",
+      "magazines": "Digital Magazines"
+    }
+  },
+  "homepage": {
+    "hero": {
+      "page_title": "Home | Raz Podestá - Strategic Web Development",
+      "page_description": "Building elite digital assets: from high-conversion e-commerce to dynamic web applications with a focus on performance and user experience.",
+      "LANDINGS_SUBTITLE": "Pages designed for one purpose: conversion.",
+      "LANDINGS_TITLE": "LANDING PAGES",
+      "LANDINGS_FEATURES": "High-Impact Copywriting · A/B Testing Ready · Performance Analytics",
+      "ECOMMERCE_SUBTITLE": "Online stores that sell and build a brand.",
+      "ECOMMERCE_TITLE": "E-COMMERCE",
+      "ECOMMERCE_FEATURES": "Payment Gateways · Inventory Management · Advanced SEO",
+      "SHOWROOMS_SUBTITLE": "Digital presence that reflects corporate excellence.",
+      "SHOWROOMS_TITLE": "CORPORATE SHOWROOMS",
+      "SHOWROOMS_FEATURES": "Brand Storytelling · Service Showcase · B2B Lead Generation",
+      "HOTELS_SUBTITLE": "Centralized management for guests and reservations.",
+      "HOTELS_TITLE": "HOSPITALITY",
+      "HOTELS_FEATURES": "Custom Booking Engine · Admin Panel · Multi-language Support",
+      "COMMUNITIES_SUBTITLE": "Exclusive spaces for members and partners to connect.",
+      "COMMUNITIES_TITLE": "ONLINE COMMUNITIES",
+      "COMMUNITIES_FEATURES": "Member Login · Protected Content · Subscriptions",
+      "NGO_SUBTITLE": "Digital tools to amplify social impact.",
+      "NGO_TITLE": "NGO & NON-PROFIT",
+      "NGO_FEATURES": "Donation Systems · Volunteer Management · Impact Showcase",
+      "PORTFOLIOS_SUBTITLE": "Visually stunning showcases for creatives.",
+      "PORTFOLIOS_TITLE": "CREATIVE PORTFOLIOS",
+      "PORTFOLIOS_FEATURES": "Dynamic Galleries · High-Resolution Media · Contact Forms",
+      "MAGAZINES_SUBTITLE": "Dynamic content platforms optimized for engagement.",
+      "MAGAZINES_TITLE": "DIGITAL MAGAZINES",
+      "MAGAZINES_FEATURES": "Headless CMS · SEO Strategy · Newsletter Integration",
+      "FASHION_SUBTITLE": "Immersive digital experiences for luxury fashion.",
+      "FASHION_TITLE": "FASHION WEAR",
+      "FASHION_FEATURES": "Virtual Try-On · Interactive Lookbooks · E-commerce Integration",
+      "CTA_BUTTON": "View Project"
+    },
+    "about_section": {
+      "title": "Engineer, Creative, Strategist.",
+      "bio_part_1": "With a foundation forged over <strong class=\"font-bold text-white\">20 years in software engineering</strong>, today I merge technical rigor with a passion for creativity and conversion strategy. My specialty is forging <strong class=\"font-bold text-white\">elite digital ecosystems</strong>: from high-conversion sales funnels to PWAs with a *Mobile-First* philosophy.",
+      "bio_part_2": "To do this, I've built my own arsenal: my sovereign AI co-pilot <strong class=\"font-bold text-white\">LIA Legacy</strong> and a methodology that accelerates development. I don't build sites, I build scalable assets designed for one thing: <strong class=\"font-bold text-white\">results</strong>.",
+      "cta_button": "Read the Full Story"
+    },
+    "value_proposition_section": {
+      "tech_stack_title": "Favorite Technologies",
+      "tech_stack_cta": "Click on any technology to explore its official site.",
+      "title": "Beyond Code: Building Elite Digital Assets",
+      "subtitle": "My philosophy is based on creating solutions that are not only technically flawless, but also drive growth, captivate users, and become strategic pillars for your business. Excellence is not an option, it's the starting point.",
+      "pillars": [
+        {
+          "title": "Vanguard Architecture",
+          "description": "I build on solid foundations with clean, scalable, and maintainable code, ensuring your project grows frictionlessly with unwavering data security."
+        },
+        {
+          "title": "Interaction & Aesthetics",
+          "description": "I design intuitive and fluid interfaces where every micro-interaction and animation has a purpose: to guide the user and reinforce a perception of quality and technical mastery."
+        },
+        {
+          "title": "Business Results",
+          "description": "My work goes beyond aesthetics. I implement technical SEO best practices and performance optimization (Core Web Vitals) to ensure maximum visibility and a real impact on your goals."
+        }
+      ],
+      "testimonial": {
+        "quote": "Working with Raz was a turning point. His strategic vision and flawless technical execution not only delivered a world-class product, but transformed how we understand the potential of our digital platform.",
+        "author_name": "Alex Johnson",
+        "author_role": "CEO, Tech Innovators Inc."
+      }
+    },
+    "contact": {
+      "title": "GET IN TOUCH",
+      "form_cta": "Have an idea or project in mind? I'd love to hear about it. Fill out the form and I'll get back to you shortly.",
+      "form_placeholder_name": "* Name",
+      "form_placeholder_email": "* Email",
+      "form_placeholder_message": "* Your message...",
+      "form_button_submit": "Send Message",
+      "validation": {
+        "name_required": "Name is required",
+        "email_required": "Email is required",
+        "email_invalid": "Please enter a valid email",
+        "message_too_short": "Message must be at least 10 characters"
+      }
+    },
+    "history_section": {
+      "title": "Forged in Code",
+      "subtitle": "Discover the fusion of two decades of systems engineering with a creative vision obsessed with results. This is not just a portfolio; it is the legacy of an architecture built to last."
+    },
+    "ai_gallery_section": {
+      "badge": "Ideogram 3.0 Powered",
+      "title": "AI Visual Synth",
+      "subtitle": "Explore a curated collection of algorithmically generated assets. Photorealism, perfect typography, and stylistic consistency, orchestrated by our sovereign CMS.",
+      "overlay_indicator": "LIVE RENDER • WEBGL 2.0",
+      "footer_prompt": "Advanced Prompt Engineering",
+      "footer_upscaling": "8K Upscaling & Optimization",
+      "items": {
+        "neon-typography": {
+          "title": "Neon Glass Typography",
+          "description": "3D typography render with neon tubes and glass."
+        },
+        "editorial-fashion": {
+          "title": "Editorial Fashion",
+          "description": "High-fashion composition with photorealistic textures."
+        },
+        "tech-badge": {
+          "title": "Titanium Tech Badge",
+          "description": "Macro product shot with brushed titanium finish."
+        },
+        "transparent-gadget": {
+          "title": "Transparent Hardware",
+          "description": "Engineering visualization of a futuristic device."
+        },
+        "luxury-perfume": {
+          "title": "Luxury Glassware",
+          "description": "Product photography with rim lighting."
+        },
+        "concept-car": {
+          "title": "Automotive Concept",
+          "description": "Abstract detail of carbon fiber headlights."
+        },
+        "concrete-workspace": {
+          "title": "Concrete Workspace",
+          "description": "Minimalist interior design with raw concrete."
+        },
+        "cyberpunk-street": {
+          "title": "Cyberpunk Atmosphere",
+          "description": "Night street photography with volumetric lighting."
+        },
+        "abstract-geometry": {
+          "title": "Parametric Geometry",
+          "description": "White abstract architecture against deep blue sky."
+        },
+        "fluid-shapes": {
+          "title": "Iridescent Fluids",
+          "description": "3D liquid metal simulation with chromatic dispersion."
+        },
+        "mechanical-insect": {
+          "title": "Clockwork Insect",
+          "description": "Steampunk mechanical insect macro photography."
+        },
+        "neural-network": {
+          "title": "Neural Network Art",
+          "description": "Abstract visualization of data streams."
+        }
+      }
+    }
+  },
+  "footer": {
+    "newsletter_title": "Join the Ecosystem",
+    "newsletter_placeholder": "Your email address",
+    "newsletter_button": "Subscribe",
+    "column_nav_title": "Navigation",
+    "column_services_title": "Services",
+    "column_legal_title": "Legal",
+    "rights_reserved": "© 2025 All rights reserved.",
+    "made_by": "Forged by Raz Podestá | MetaShark Tech"
+  },
+  "language_switcher": {
+    "label": "Language",
+    "en-US": "English",
+    "es-ES": "Español",
+    "pt-BR": "Português"
+  },
+  "not_found": {
+    "title": "Page Not Found",
+    "description": "It seems you've ventured into undefined territory. The route you are looking for does not exist in this version of the matrix.",
+    "cta_button": "Return to Base",
+    "error_code": "ERR_ROUTE_MISSING • SYSTEM_ID_404"
+  },
+  "server_error": {
+    "title": "System Malfunction",
+    "description": "A critical anomaly has been detected in the core. Our automated sentinels have been notified and recovery protocols are engaging.",
+    "retry_button": "Retry Connection",
+    "home_button": "Emergency Evac (Home)"
+  },
+  "maintenance": {
+    "title": "System Upgrade in Progress",
+    "description": "We are currently deploying architectural improvements to the ecosystem. Access is temporarily restricted to ensure data integrity.",
+    "estimated_return": "Expected uptime: Shortly."
+  },
+  "quien_soy": {
+    "page_title": "Who I Am | Raz Podestá - Digital Ecosystem Architect",
+    "page_description": "Discover the fusion of two decades of elite software engineering with a creative, AI-driven vision, designed to build high-performance digital assets.",
+    "intro_title": "The Architect Behind the Machine",
+    "intro_subtitle": "My name is Raz Podestá. And my purpose is to transform your vision into a high-performance digital asset.",
+    "act_i": {
+      "title": "Act I: The Engineer's Foundation",
+      "description": "For over 20 years, my career was forged in the engine room of technology: backend systems architecture, data business, and data analysis. This foundation in systems engineering is not just my past; it is the guarantee that every project I build today is born on unbreakable foundations, designed for scale and resilience."
+    },
+    "act_ii": {
+      "title": "Act II: The Strategic Shift",
+      "description": "I realized that the market didn't need more code, but holistic solutions that integrated technical excellence with a compelling brand strategy and user experience. This was my turning point: the decision to become independent to merge the rigor of an engineer with the vision of a creative architect."
+    },
+    "act_iii": {
+      "title": "Act III: The Sovereign Arsenal",
+      "description": "To materialize this vision, I forged my own arsenal. 'LIA Legacy,' my sovereign AI co-pilot, not only radically accelerates development but acts as a strategic co-author in every solution. In parallel, my 'ES' methodology ensures a high-speed, high-clarity development lifecycle, which translates into a drastic reduction in technical debt for my clients."
+    },
+    "act_iv": {
+      "title": "Act IV: The Digital Premise Philosophy",
+      "description": "My philosophy is simple: I don't build 'sites,' I build 'digital premises.' Every project begins with a robust architectural foundation (an Nx monorepo) prepared for unlimited growth. This means that when you invest in a solution with me, you're not buying a house; you're acquiring land that's ready for a skyscraper. Scalability isn't a future idea; it's the starting point."
+    },
+    "act_v": {
+      "title": "Act V: The Growth Arsenal",
+      "description": "Creativity and technology only make sense if they drive results. That's why my work spans the entire conversion spectrum: from designing marketing and sales funnels to creating high-quality content and developing Progressive Web Apps (PWAs) that dominate the mobile experience. I am a full-stack builder and a strategic partner in modernizing and evaluating technological projects."
+    }
+  },
+  "mission_vision": {
+    "mission_title": "Our Mission",
+    "mission_description": "To orchestrate the entire digital conversion lifecycle. We forge intelligent, sovereign ecosystems that unify brand strategy, experience creation, and continuous optimization, transforming marketing from a game of guesswork into a science of predictable growth.",
+    "vision_title": "Our Vision: The Growth Flywheel",
+    "vision_subtitle": "Our vision is to be the driving force behind a new paradigm: the web as a living, self-optimizing ecosystem, where every interaction fuels a perpetual growth flywheel.",
+    "vision_pillars": [
+      {
+        "title": "Understand",
+        "description": "We don't just capture metrics; we achieve holistic observability. We integrate qualitative and quantitative data to build a dynamic visitor profile, understanding the 'why' behind every 'what'."
+      },
+      {
+        "title": "Adapt",
+        "description": "The platforms we build are not static. They are living entities that use artificial intelligence to adapt and evolve harmoniously, personalizing the experience in real-time to meet each user's needs."
+      },
+      {
+        "title": "Maximize",
+        "description": "Conversion is not an event, it's a science. Our ecosystem uses the insights generated to fuel a cycle of continuous optimization, ensuring that every asset and every campaign becomes inherently more effective over time, maximizing business objectives."
+      }
+    ]
+  },
+  "blog_page": {
+    "page_title": "Blog | Raz Podestá - Digital Ecosystems & Strategy",
+    "page_description": "Explore articles on software architecture, frontend development, artificial intelligence, and digital strategy.",
+    "featured_title": "Featured Post",
+    "all_posts_title": "All Posts",
+    "read_more_cta": "Read More"
+  },
+  "contact_page": {
+    "page_title": "Contact | Raz Podestá",
+    "page_description": "Get in touch to discuss your next project. Let's talk about how we can build an elite digital asset together.",
+    "title": "Let's Start a Conversation",
+    "subtitle": "I am available to discuss new collaborations, projects, or simply to exchange ideas about technology and strategy. Use the form below to send me a direct message."
+  },
+  "design_system_page": {
+    "page_title": "Design System | Raz Podestá",
+    "page_description": "Explore the components, design tokens, and visual philosophy that build this portfolio's interface.",
+    "title": "Design System",
+    "subtitle": "A transparent look at the visual and functional building blocks of this digital ecosystem.",
+    "construction_notice": "This section is currently under construction. Soon you will be able to explore the color palette, typographic hierarchy, and the React component library that bring this site to life."
+  },
+  "cocreation_page": {
+    "page_title": "Co-creation | Raz Podestá",
+    "page_description": "Discover my collaborative framework for transforming ideas into high-performance digital assets.",
+    "title": "Co-creation Framework",
+    "subtitle": "My process for collaborating with you, from idea conception to deployment and continuous optimization.",
+    "construction_notice": "This section is currently under construction. Here I will detail my work methodology, project phases, and how we will partner to ensure the success of your vision."
+  },
+  "legal": {
+    "privacy_policy": {
+      "title": "Privacy Policy",
+      "last_updated": "November 12, 2025",
+      "content": [
+        {
+          "heading": "1. Introduction",
+          "body": "Welcome to my portfolio. Your privacy is of the utmost importance. This policy details what personal data is collected and how it is used."
+        },
+        {
+          "heading": "2. Data We Collect",
+          "body": "For the visitor widget, we collect anonymous geolocation data through public APIs (IP-API, Open-Meteo) to personalize the experience. For the newsletter subscription, we use Supabase Auth, which may involve the use of cookies to manage your session. We do not sell or share your data with third parties."
+        }
+      ]
+    },
+    "terms_of_service": {
+      "title": "Terms of Service",
+      "last_updated": "November 12, 2025",
+      "content": [
+        {
+          "heading": "1. Acceptance of Terms",
+          "body": "By using this website, you agree to comply with these terms and conditions of use. The content and projects displayed here are my intellectual property, unless otherwise stated."
+        },
+        {
+          "heading": "2. Use of the Site",
+          "body": "This site is provided 'as is' for informational and professional purposes. The use of its content for commercial purposes without prior explicit consent is not permitted. Any attempt to disrupt or compromise the security of the site is prohibited."
+        }
+      ]
+    }
+  },
+  "curriculum": {
+    "page_title": "Raz Podestá's Resume",
+    "page_description": "Professional resume of Raz Podestá, Digital Ecosystems Architect and Full-Stack Developer.",
+    "print_button": "Print",
+    "printable_footer": "CURRICULUM DEVELOPED BY RAZ PODESTÁ - PRINTABLE VERSION 2025",
+    "header": {
+      "name": "Raz Podestá",
+      "title": "Digital Ecosystems Architect | Full-Stack Developer | AI",
+      "phone": "Whatsapp +55 (48) 9212-3079",
+      "email": "razpodesta@gmail.com",
+      "linkedin": "linkedin.com/in/razpodesta",
+      "location": "Florianópolis, SC, Brazil"
+    },
+    "summary": {
+      "title": "Professional Summary",
+      "content": "A multidisciplinary software architect with over 20 years of experience, specializing in creating 'intelligent digital brains' instead of simple websites. My philosophy is to merge deep systems engineering with a strategic product vision and a passion for UX to build scalable, resilient, and high-performance digital assets that drive measurable business results. I don't build sites; I build sovereign ecosystems designed to grow."
+    },
+    "experience": {
+      "title": "Experience",
+      "items": [
+        {
+          "role": "Digital Ecosystems Architect & Founder",
+          "company": "MetaShark Tech",
+          "period": "2020 - Present",
+          "location": "Florianópolis, Brazil",
+          "duties": [
+            "Design and development of software architectures based on monorepos (Nx) for complex projects.",
+            "Implementation of sovereign Headless CMS and GraphQL APIs with Apollo Server, NestJS, and Sequelize.",
+            "Creation of high-performance Progressive Web Apps (PWA) with Next.js, TypeScript, and Tailwind CSS.",
+            "Development of 'LIA Legacy', an orchestrating AI co-pilot to accelerate the software development lifecycle."
+          ]
+        },
+        {
+          "role": "Technical Lead & Software Architect",
+          "company": "Various Technology Consultancies",
+          "period": "2000 - 2020",
+          "location": "Latin America",
+          "duties": [
+            "Led development teams on large-scale projects for the finance, retail, and media sectors.",
+            "Optimized SQL and NoSQL databases, achieving performance improvements of up to 300%.",
+            "Implemented Continuous Integration and Continuous Deployment (CI/CD) pipelines, reducing time-to-market by 50%.",
+            "Mentored and trained developers, improving code quality and team productivity."
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "items": [
+        {
+          "degree": "Computer Science and Management Engineering",
+          "university": "University of Science and Technology (UCIT)",
+          "period": "2002 - 2006",
+          "location": "Santiago, Chile"
+        },
+        {
+          "degree": "Law",
+          "university": "University of Chile",
+          "period": "1994 - 1998",
+          "location": "Santiago, Chile"
+        }
+      ]
+    },
+    "skills_section": {
+      "title": "Skills & Tech Stack",
+      "categories": [
+        {
+          "title": "Frontend",
+          "skills": [
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Vue.js",
+            "Svelte",
+            "Tailwind CSS",
+            "Framer Motion",
+            "Three.js"
+          ]
+        },
+        {
+          "title": "Backend",
+          "skills": [
+            "Node.js",
+            "NestJS",
+            "Python",
+            "GraphQL",
+            "REST APIs",
+            "Go"
+          ]
+        },
+        {
+          "title": "Databases",
+          "skills": [
+            "PostgreSQL",
+            "MongoDB",
+            "Redis",
+            "SQL Server"
+          ]
+        },
+        {
+          "title": "DevOps & Git",
+          "skills": [
+            "Git",
+            "Jest",
+            "CI/CD",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "title": "AI & Blockchain",
+          "skills": [
+            "LangChain",
+            "TensorFlow",
+            "PyTorch",
+            "Solidity",
+            "Smart Contracts"
+          ]
+        },
+        {
+          "title": "E-commerce & Marketing",
+          "skills": [
+            "Shopify",
+            "WooCommerce",
+            "PrestaShop",
+            "VTEX",
+            "Meta Ads",
+            "Google Ads"
+          ]
+        }
+      ]
+    },
+    "methodologies": {
+      "title": "Methodologies & Principles",
+      "items": [
+        "Architecture by Manifesto",
+        "Scrum",
+        "SOLID",
+        "DRY",
+        "CI/CD",
+        "Mobile-First Development"
+      ]
+    },
+    "hobbies": {
+      "title": "Hobbies & Interests",
+      "content": "AI-assisted music composition, exploring new software architectures, and studying the philosophy behind complex systems."
+    },
+    "call_to_action": {
+      "title": "Let's Build Together",
+      "content": "My passion is to transform ambitious visions into digital reality. If you have a project in mind or are looking for a strategic partner to take your platform to the next level, I would love to hear your vision and explore if we can create quality software together that endures and scales."
+    }
+  },
+  "technologies_page": {
+    "page_title": "Technologies & Stack | Raz Podestá",
+    "page_description": "Explore the complete universe of technologies, languages, and tools available in my development arsenal.",
+    "title": "Tech Arsenal",
+    "subtitle": "A comprehensive index of every tool, language, and framework available to build your next digital solution.",
+    "search_placeholder": "Search technology, language, or tool...",
+    "load_more_button": "Load More Technologies",
+    "showing_results": "Showing {count} technologies",
+    "visit_official": "Official Site",
+    "category_all": "All",
+    "category_frontend": "Frontend",
+    "category_backend": "Backend",
+    "category_devops": "DevOps & Cloud",
+    "category_ai": "AI & Data",
+    "category_design": "Design",
+    "category_other": "Others",
+    "library_help_btn": "Library Help",
+    "library_help_title": "Architecture Resource",
+    "library_help_desc": "This centralized index facilitates the selection of technologies for new projects, ensuring visual consistency and quick access to technical sources of truth.",
+    "btn_docs": "Icon Documentation",
+    "btn_repo": "GitHub Repository",
+    "modal_install_title": "Library Installation",
+    "modal_usage_title": "Implementation",
+    "modal_close": "Close",
+    "scroll_top": "Scroll Up",
+    "scroll_bottom": "Scroll Down",
+    "view_details": "View Details"
+  },
+  "lucide_page": {
+    "page_title": "Lucide Iconography | Raz Podestá",
+    "page_description": "Explore the complete collection of Lucide icons available in the design system.",
+    "header_title": "Lucide Universe",
+    "header_subtitle": "A collection of beautiful and consistent SVG icons for modern interfaces.",
+    "search_placeholder": "Search icon by name...",
+    "load_more_button": "Load More Icons",
+    "showing_results": "Showing {count} of {total} icons",
+    "visit_official": "View Documentation",
+    "copy_import": "Copy JSX",
+    "category_all": "All",
+    "view_details": "View Details",
+    "modal_install_title": "Library Installation",
+    "modal_usage_title": "Implementation",
+    "modal_close": "Close",
+    "scroll_top": "Scroll Up",
+    "scroll_bottom": "Scroll Down",
+    "library_help_btn": "Library Help",
+    "library_help_title": "Architecture Resource",
+    "library_help_desc": "This centralized index facilitates icon selection for new projects.",
+    "btn_docs": "Icon Documentation",
+    "btn_repo": "GitHub Repository"
+  },
+  "visitor_hud": {
+    "label_visitor_info": "VISITOR INFORMATION",
+    "label_ip_visitor": "VISITOR I.P.",
+    "footer_credits": "Component created by Raz Podestá - MetaShark Tech",
+    "status_calibrating": "CALIBRATING...",
+    "status_error": "SIGNAL LOST",
+    "label_location": "LOCATION",
+    "label_weather": "WEATHER",
+    "weather_sunny": "SUNNY",
+    "weather_rainy": "RAINY",
+    "weather_cloudy": "CLOUDY",
+    "label_time": "LOCAL TIME",
+    "coords_format": "COORDINATES"
+  },
+  "profile_page": {
+    "page_title": "My Profile | Raz Podestá",
+    "welcome_title": "Digital Sanctuary",
+    "level_label": "Current Level",
+    "xp_label": "Experience",
+    "inventory_title": "Artifact Inventory",
+    "empty_inventory_message": "Your inventory is empty. Explore the ecosystem to discover artifacts."
+  },
+  "project_details": {
+    "landing-pages-de-conversion": {
+      "id": "landing-pages-de-conversion",
+      "title": "High-Conversion Landing Pages",
+      "subtitle": "Persuasion Engineering at Light Speed",
+      "introduction": {
+        "heading": "The Monorepo as a Growth Engine",
+        "body": "This is not a simple static page. It is a digital asset forged within an Nx Monorepo ecosystem, designed to scale without technical limits. By decoupling the interface from the logic, we guarantee instant load times (LCP < 0.8s) and an architecture ready to integrate A/B testing at the Edge level seamlessly."
+      },
+      "tech_stack": [
+        "Next.js 15 (SSG)",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "React Hook Form",
+        "Zod Validation"
+      ],
+      "backend_architecture": {
+        "title": "Supabase: Sovereign Lead Capture",
+        "description": "Serverless infrastructure for zero-latency data management.",
+        "features": [
+          "Edge Functions for form processing",
+          "Real-time data validation",
+          "Webhooks for CRM integration"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Total Internationalization",
+          "detail": "Native support for 127 languages with IP detection."
+        },
+        {
+          "name": "Behavioral Analytics",
+          "detail": "Integrated heatmaps and session recording."
+        }
+      ],
+      "ui_sections": [
+        "High-Impact Hero",
+        "Dynamic Social Proof",
+        "Benefits Grid",
+        "Smart Form",
+        "FAQ Accordion",
+        "Floating CTA"
+      ],
+      "branding": {
+        "font_heading": "Clash Display",
+        "font_body": "Satoshi",
+        "primary_color": "#7c3aed",
+        "layout_style": "minimal"
+      }
+    },
+    "ecommerce-de-autor": {
+      "id": "ecommerce-de-autor",
+      "title": "Headless & Composable E-Commerce",
+      "subtitle": "Frictionless Sales, Total Brand Experience",
+      "introduction": {
+        "heading": "Scalable Commerce Architecture",
+        "body": "Built on Composable Commerce principles within our Monorepo. We separate the frontend from inventory logic to deliver instant shopping experiences. Ready to handle massive traffic spikes (Black Friday) thanks to Serverless infrastructure and intelligent Edge caching."
+      },
+      "tech_stack": [
+        "Next.js (SSR/ISR)",
+        "Zustand (Persistent Cart)",
+        "Stripe API",
+        "Radix UI",
+        "React Query"
+      ],
+      "backend_architecture": {
+        "title": "Order Orchestration with Supabase",
+        "description": "Real-time Postgres database for stock management.",
+        "features": [
+          "Real-time inventory sync (Websockets)",
+          "Secure customer authentication",
+          "Database triggers for transactional emails"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Algolia/MeiliSearch Search",
+          "detail": "Instant, typo-tolerant search results."
+        },
+        {
+          "name": "Auth Shield",
+          "detail": "Biometric security (Passkeys) for customer login."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "AI-driven shopping personalization.",
+        "capabilities": [
+          "Predictive product recommendations",
+          "Pre-sales support chatbot"
+        ]
+      },
+      "ui_sections": [
+        "Dynamic Showcase",
+        "Advanced Filters",
+        "Quick View Modal",
+        "Optimized Checkout",
+        "Order History"
+      ],
+      "branding": {
+        "font_heading": "Cabinet Grotesk",
+        "font_body": "Inter",
+        "primary_color": "#0ea5e9",
+        "layout_style": "corporate"
+      }
+    },
+    "showrooms-corporativos": {
+      "id": "showrooms-corporativos",
+      "title": "Immersive Corporate Showroom",
+      "subtitle": "Global B2B Authority Projection",
+      "introduction": {
+        "heading": "Sovereign Digital Identity",
+        "body": "A digital ecosystem designed to inspire trust and authority. Thanks to the Monorepo, we share design components (Design System) across multiple business verticals, ensuring absolute brand consistency while maintaining flexibility to innovate in visual presentation."
+      },
+      "tech_stack": [
+        "Next.js 15",
+        "React Three Fiber (3D)",
+        "GSAP ScrollTrigger",
+        "WebGL Shaders"
+      ],
+      "backend_architecture": {
+        "title": "Enterprise Headless CMS",
+        "description": "Decoupled corporate content management.",
+        "features": [
+          "RBAC Roles (Admin/Editor/Viewer)",
+          "Content approval pipeline",
+          "Federated GraphQL API"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Multi-Tenant",
+          "detail": "Infrastructure ready to host multiple group brands under one codebase."
+        },
+        {
+          "name": "Lead Scoring",
+          "detail": "Automatic B2B prospect qualification based on interaction."
+        }
+      ],
+      "ui_sections": [
+        "4K Video Hero",
+        "Corporate Timeline",
+        "Global Presence Map",
+        "3D Product Viewer",
+        "Investor Relations Hub"
+      ],
+      "branding": {
+        "font_heading": "Playfair Display",
+        "font_body": "Lato",
+        "primary_color": "#1e293b",
+        "layout_style": "immersive"
+      }
+    },
+    "plataformas-hoteleras": {
+      "id": "plataformas-hoteleras",
+      "title": "Hospitality & Booking Engine",
+      "subtitle": "Real-Time Reservation Management",
+      "introduction": {
+        "heading": "Synchronized Availability",
+        "body": "More than a website, it's an operations engine. We leverage the power of Node.js in the Monorepo backend to manage concurrency and avoid overbooking. The architecture allows scaling from a boutique hotel to an international chain without rewriting the core."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Date-fns",
+        "Mapbox GL",
+        "PostgreSQL",
+        "Redis (Caching)"
+      ],
+      "backend_architecture": {
+        "title": "Supabase Availability Engine",
+        "description": "Complex date and pricing logic in database.",
+        "features": [
+          "Optimistic room locking",
+          "Stored procedures for rate calculation",
+          "Secure payment webhooks"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "PDF Voucher Generation",
+          "detail": "On-the-fly document rendering with React-PDF."
+        },
+        {
+          "name": "Loyalty System",
+          "detail": "Points and rewards managed on private Blockchain."
+        }
+      ],
+      "ui_sections": [
+        "Availability Search",
+        "Room Gallery",
+        "Local Experiences",
+        "Guest Dashboard",
+        "Review Integration"
+      ],
+      "branding": {
+        "font_heading": "Cinzel",
+        "font_body": "Montserrat",
+        "primary_color": "#c084fc",
+        "layout_style": "editorial"
+      }
+    },
+    "comunidades-online": {
+      "id": "comunidades-online",
+      "title": "Digital Community & Membership",
+      "subtitle": "Real-Time Interaction and Exclusive Content",
+      "introduction": {
+        "heading": "Scalable Social Infrastructure",
+        "body": "We build living digital spaces. Using WebSockets and Supabase's real-time layer within our Monorepo, we facilitate instant interactions (chat, notifications) that scale horizontally. All under a robust authentication system and granular roles."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Supabase Realtime",
+        "TipTap (Editor)",
+        "SWR",
+        "WebSockets"
+      ],
+      "backend_architecture": {
+        "title": "Real-Time Social Backend",
+        "description": "Event management and user presence.",
+        "features": [
+          "Live subscription channels",
+          "Row Level Security for strict privacy",
+          "Automatic moderation"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Gamification (Protocol 33)",
+          "detail": "Integrated leveling, badges, and rewards system."
+        },
+        {
+          "name": "Automated Newsletter",
+          "detail": "Weekly summaries generated automatically."
+        }
+      ],
+      "ui_sections": [
+        "Activity Feed",
+        "Discussion Forums",
+        "Member Directory",
+        "Private Chat",
+        "Subscription Dashboard"
+      ],
+      "branding": {
+        "font_heading": "Space Grotesk",
+        "font_body": "DM Sans",
+        "primary_color": "#10b981",
+        "layout_style": "minimal"
+      }
+    },
+    "plataformas-ong": {
+      "id": "plataformas-ong",
+      "title": "NGOs & Social Impact",
+      "subtitle": "Transparency and Fundraising",
+      "introduction": {
+        "heading": "Technology for Change",
+        "body": "Trust is the currency. We use modern architecture immutability and recurring payment API integration to maximize donations. The Monorepo allows rapid deployment of 'campaign landing pages' inheriting the security and design of the main platform."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Recharts (Visualization)",
+        "Stripe Donations",
+        "React Markdown"
+      ],
+      "backend_architecture": {
+        "title": "Impact Traceability",
+        "description": "Auditable database and CRM management.",
+        "features": [
+          "Immutable donation record",
+          "Volunteer database management",
+          "Public transparency API"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Blockchain Traceability",
+          "detail": "Cryptographic proof of fund destination."
+        },
+        {
+          "name": "AAA Accessibility",
+          "detail": "Strict WCAG 2.1 compliance for total inclusion."
+        }
+      ],
+      "ui_sections": [
+        "Impact Storytelling",
+        "Donation Thermometer",
+        "Donor Portal",
+        "Project Map",
+        "Interactive Annual Reports"
+      ],
+      "branding": {
+        "font_heading": "Merriweather",
+        "font_body": "Open Sans",
+        "primary_color": "#f59e0b",
+        "layout_style": "editorial"
+      }
+    },
+    "portafolios-creativos": {
+      "id": "portafolios-creativos",
+      "title": "Creative Author Portfolio",
+      "subtitle": "The Ultimate Digital Gallery",
+      "introduction": {
+        "heading": "Visual Performance Without Compromise",
+        "body": "Designed for artists who demand quality. We implement advanced progressive image loading techniques and smooth page transitions (SPA feel) on an SSG architecture. The Monorepo ensures your portfolio is not only beautiful but technically perfect in Google's eyes."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Framer Motion (Page Transitions)",
+        "Lenis Scroll",
+        "Cloudinary / Imgix"
+      ],
+      "backend_architecture": {
+        "title": "Digital Asset Manager (DAM)",
+        "description": "API optimized for heavy media delivery.",
+        "features": [
+          "On-the-fly image transformation",
+          "4K video streaming support",
+          "Aggressive CDN caching"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Semantic Dark/Light Mode",
+          "detail": "Total adaptation of visual atmosphere."
+        },
+        {
+          "name": "Experimental Navigation",
+          "detail": "Non-linear and exploratory interfaces."
+        }
+      ],
+      "ui_sections": [
+        "Masonry Grid",
+        "Immersive Lightbox",
+        "Interactive About Me",
+        "Process Journal",
+        "Minimalist Contact"
+      ],
+      "branding": {
+        "font_heading": "Syne",
+        "font_body": "Manrope",
+        "primary_color": "#ec4899",
+        "layout_style": "brutalist"
+      }
+    },
+    "revistas-digitales": {
+      "id": "revistas-digitales",
+      "title": "High-End Digital Publishing",
+      "subtitle": "Editorial Content at Scale",
+      "introduction": {
+        "heading": "SEO and Massive Readability",
+        "body": "An editorial platform built for speed and indexing. We use Incremental Static Regeneration (ISR) to serve fresh content without sacrificing static site performance. Modular architecture allows surgical injection of ads or paywalls without affecting the reading experience."
+      },
+      "tech_stack": [
+        "Next.js (ISR)",
+        "MDX",
+        "Algolia Search",
+        "Newsletter Integration"
+      ],
+      "backend_architecture": {
+        "title": "Sovereign CMS API",
+        "description": "Centralized editorial management.",
+        "features": [
+          "Flexible data modeling with JSONB",
+          "Multi-author support",
+          "Content syndication API (RSS/JSON)"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Smart Paywall",
+          "detail": "Access logic based on subscription or micropayments."
+        },
+        {
+          "name": "AMP Support",
+          "detail": "Accelerated versions for Google Discover."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "Intelligent editorial assistant.",
+        "capabilities": [
+          "TL;DR summary generation",
+          "Automatic content tagging",
+          "Neural translation to 5 languages"
+        ]
+      },
+      "ui_sections": [
+        "Editorial Cover",
+        "Immersive Article",
+        "Smart Sidebar",
+        "Category Archive",
+        "Newsletter Popup"
+      ],
+      "branding": {
+        "font_heading": "Bodoni Moda",
+        "font_body": "Lora",
+        "primary_color": "#be123c",
+        "layout_style": "editorial"
+      }
+    },
+    "fashion-wear-de-lujo": {
+      "id": "fashion-wear-de-lujo",
+      "title": "Fashion Wear & Luxury",
+      "subtitle": "Sensory Brand Experience",
+      "introduction": {
+        "heading": "Aesthetic and Technical Vanguard",
+        "body": "Where fashion meets code. We use WebGL and custom Shaders to create digital textures you can almost touch. Within the Monorepo, this application pushes browser limits, offering a fluid, visually dazzling 'App-like' experience."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Three.js / React Three Fiber",
+        "WebGL Shaders",
+        "Lenis Smooth Scroll"
+      ],
+      "backend_architecture": {
+        "title": "High-Frequency Inventory",
+        "description": "Global luxury stock synchronization.",
+        "features": [
+          "Drop management and limited releases",
+          "Automated waitlists",
+          "Integration with fashion ERPs"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Virtual Try-On (AR)",
+          "detail": "Accessory trial via webcam and augmented reality."
+        },
+        {
+          "name": "Video Commerce",
+          "detail": "Direct purchase over runway videos."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "Virtual personal stylist.",
+        "capabilities": [
+          "Outfit recommendation based on visual style",
+          "Visual search for similar products"
+        ]
+      },
+      "ui_sections": [
+        "Full-Screen Video Hero",
+        "Interactive Lookbook",
+        "Cinematic Product Card",
+        "Collection Story",
+        "Exclusive Checkout"
+      ],
+      "branding": {
+        "font_heading": "Italiana",
+        "font_body": "Tenor Sans",
+        "primary_color": "#000000",
+        "layout_style": "immersive"
+      }
+    }
+  }
+}

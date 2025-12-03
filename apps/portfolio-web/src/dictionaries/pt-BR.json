@@ -1,0 +1,1030 @@
+{
+  "header": {
+    "talk": "Vamos Conversar",
+    "tagline": "Arquiteto de Soluções Criativas e Inteligentes",
+    "personal_portfolio": "WEBSITE PESSOAL & PORTFÓLIO",
+    "job_title": "Portfólio de Projetos",
+    "mobile_title": "Raz Podestá",
+    "mobile_subtitle": "WEBSITE PESSOAL & PORTFÓLIO"
+  },
+  "nav-links": {
+    "nav_links": {
+      "curriculum": "Currículo",
+      "sobre_mi": "Sobre Mim",
+      "quien_soy": "Quem Sou Eu",
+      "mision_vision": "Missão e Visão",
+      "proyectos": "Projetos",
+      "cocreacion": "Co-criação",
+      "historia": "História",
+      "servicios": "Serviços",
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "blog": "Blog",
+      "contacto": "Contato",
+      "contacto_directo": "Contato Direto",
+      "whatsapp": "WhatsApp",
+      "email": "Email",
+      "nextjs": "Next.js",
+      "react": "React",
+      "tailwind_css": "Tailwind CSS",
+      "svelte": "Svelte",
+      "nodejs": "Node.js",
+      "nestjs": "NestJS",
+      "databases": "Bancos de Dados",
+      "ecommerce": "E-commerce",
+      "shopify": "Shopify",
+      "woocommerce": "WooCommerce",
+      "prestashop": "PrestaShop",
+      "vtex": "VTEX",
+      "seo_positioning": "Posicionamento SEO",
+      "paid_traffic": "Tráfego Pago",
+      "google_ads": "Google Ads",
+      "meta_ads": "Meta Ads",
+      "whatsapp_ads": "WhatsApp Ads",
+      "tiktok_ads": "TikTok Ads",
+      "spotify_ads": "Spotify Ads",
+      "custom_solutions": "Soluções Sob Medida",
+      "terminos_servicio": "Termos de Serviço",
+      "politica_privacidad": "Política de Privacidade",
+      "branding_marca": "Branding de Marca",
+      "creacion_contenidos": "Criação de Conteúdo",
+      "imagenes": "Imagens",
+      "videos": "Vídeos",
+      "musica": "Música",
+      "jingles": "Jingles",
+      "web_components": "Web Components",
+      "styling_strategies": "Estratégias de Estilo",
+      "nx_monorepo": "Monorepo com Nx",
+      "postgresql": "PostgreSQL",
+      "mongodb": "MongoDB",
+      "sistema_de_diseno": "Sistema de Design",
+      "recursos": "Recursos",
+      "lucide_icons": "Ícones Lucide",
+      "tech_icons": "Arsenal Tecnológico",
+      "landing_pages": "Landing Pages CRO",
+      "fashion_wear": "Moda de Luxo",
+      "showrooms": "Showrooms Corp.",
+      "hospitality": "Hotelaria & Reservas",
+      "communities": "Comunidades",
+      "ngo": "ONGs & Impacto",
+      "portfolios": "Portfólios Criativos",
+      "magazines": "Revistas Digitais"
+    }
+  },
+  "homepage": {
+    "hero": {
+      "page_title": "Home | Raz Podestá - Desenvolvimento Web Estratégico",
+      "page_description": "Construindo ativos digitais de elite: de e-commerce de alta conversão a aplicações web dinâmicas com foco em performance e experiência do usuário.",
+      "LANDINGS_SUBTITLE": "Páginas projetadas para um único objetivo: a conversão.",
+      "LANDINGS_TITLE": "LANDING PAGES",
+      "LANDINGS_FEATURES": "Copywriting de Alto Impacto · Prontas para Teste A/B · Análise de Dados",
+      "ECOMMERCE_SUBTITLE": "Lojas online que vendem e constroem uma marca.",
+      "ECOMMERCE_TITLE": "E-COMMERCE",
+      "ECOMMERCE_FEATURES": "Gateways de Pagamento · Gestão de Estoque · SEO Avançado",
+      "SHOWROOMS_SUBTITLE": "Presença digital que reflete a excelência da sua marca.",
+      "SHOWROOMS_TITLE": "SHOWROOMS CORPORATIVOS",
+      "SHOWROOMS_FEATURES": "Brand Storytelling · Catálogo de Serviços · Captação B2B",
+      "HOTELS_SUBTITLE": "Gestão centralizada de hóspedes e reservas.",
+      "HOTELS_TITLE": "HOTELARIA",
+      "HOTELS_FEATURES": "Motor de Reservas Sob Medida · Painel de Controle · Multidioma",
+      "COMMUNITIES_SUBTITLE": "Espaços exclusivos para conectar membros e parceiros.",
+      "COMMUNITIES_TITLE": "COMUNIDADES ONLINE",
+      "COMMUNITIES_FEATURES": "Login de Membros · Conteúdo Protegido · Assinaturas",
+      "NGO_SUBTITLE": "Ferramentas digitais para amplificar o impacto social.",
+      "NGO_TITLE": "ONGs & FUNDAÇÕES",
+      "NGO_FEATURES": "Sistemas de Doação · Gestão de Voluntários · Vitrine de Impacto",
+      "PORTFOLIOS_SUBTITLE": "Vitrines visualmente impactantes para criativos.",
+      "PORTFOLIOS_TITLE": "PORTFÓLIOS CRIATIVOS",
+      "PORTFOLIOS_FEATURES": "Galerias Dinâmicas · Mídia em Alta Resolução · Formulários",
+      "MAGAZINES_SUBTITLE": "Plataformas de conteúdo otimizadas para o engajamento.",
+      "MAGAZINES_TITLE": "REVISTAS DIGITAIS",
+      "MAGAZINES_FEATURES": "CMS Headless · Estrategia SEO · Integração com Newsletter",
+      "FASHION_SUBTITLE": "Experiências digitais imersivas para a moda de luxo.",
+      "FASHION_TITLE": "MODA DE LUXO",
+      "FASHION_FEATURES": "Provador Virtual · Lookbooks Interativos · Integração E-commerce",
+      "CTA_BUTTON": "Ver Projeto"
+    },
+    "about_section": {
+      "title": "Engenheiro, Criativo, Estratega.",
+      "bio_part_1": "Com uma base forjada ao longo de mais de <strong class=\"font-bold text-white\">20 anos em engenharia de software</strong>, hoje eu uno o rigor técnico com uma paixão pela criatividade e estratégia de conversão. Minha especialidade é forjar <strong class=\"font-bold text-white\">ecossistemas digitais de elite</strong>: desde funis de vendas de alta conversão até PWAs com filosofia *Mobile-First*.",
+      "bio_part_2": "Para isso, construí meu próprio arsenal: minha IA copiloto soberana <strong class=\"font-bold text-white\">LIA Legacy</strong> e uma metodologia que acelera o desenvolvimento. Eu não construo sites, eu construo ativos escaláveis projetados para uma única coisa: <strong class=\"font-bold text-white\">resultados</strong>.",
+      "cta_button": "Ler a História Completa"
+    },
+    "value_proposition_section": {
+      "tech_stack_title": "Tecnologias Favoritas",
+      "tech_stack_cta": "Clique em qualquer tecnologia para explorar seu site oficial.",
+      "title": "Além do Código: Construindo Ativos Digitais de Elite",
+      "subtitle": "Minha filosofia baseia-se na criação de soluções que não são apenas tecnicamente impecáveis, mas que também impulsionam o crescimento, cativam os usuários e se tornam pilares estratégicos para o seu negócio. A excelência não é uma opção, é o ponto de partida.",
+      "pillars": [
+        {
+          "title": "Arquitetura de Vanguarda",
+          "description": "Construo sobre bases sólidas com código limpo, escalável e de fácil manutenção, garantindo que seu projeto cresça sem atritos e com segurança de dados inabalável."
+        },
+        {
+          "title": "Interação e Estética",
+          "description": "Desenho interfaces intuitivas e fluidas, onde cada microinteração e animação tem um propósito: guiar o usuário e reforçar uma percepção de qualidade e domínio técnico."
+        },
+        {
+          "title": "Resultados de Negócio",
+          "description": "Meu trabalho vai além da estética. Implemento as melhores práticas de SEO técnico e otimização de performance (Core Web Vitals) para garantir máxima visibilidade e um impacto real em seus objetivos."
+        }
+      ],
+      "testimonial": {
+        "quote": "Trabalhar com o Raz foi um ponto de virada. Sua visão estratégica e execução técnica impecável não apenas nos entregaram um produto de classe mundial, mas transformaram nossa maneira de entender o potencial de nossa plataforma digital.",
+        "author_name": "Alex Johnson",
+        "author_role": "CEO, Tech Innovators Inc."
+      }
+    },
+    "contact": {
+      "title": "ENTRE EM CONTATO",
+      "form_cta": "Tem uma ideia ou projeto em mente? Adoraria ouvir sobre isso. Preencha o formulário e entrarei em contato em breve.",
+      "form_placeholder_name": "* Nome",
+      "form_placeholder_email": "* Email",
+      "form_placeholder_message": "* Sua mensagem...",
+      "form_button_submit": "Enviar Mensagem",
+      "validation": {
+        "name_required": "O nome é obrigatório",
+        "email_required": "O email é obrigatório",
+        "email_invalid": "Por favor, insira um email válido",
+        "message_too_short": "A mensagem deve ter pelo menos 10 caracteres"
+      }
+    },
+    "history_section": {
+      "title": "Forjado em Código",
+      "subtitle": "Descubra a fusão de duas décadas de engenharia de sistemas com uma visão criativa obcecada por resultados. Isto não é apenas um portfólio; é o legado de uma arquitetura construída para durar."
+    },
+    "ai_gallery_section": {
+      "badge": "Impulsionado por Ideogram 3.0",
+      "title": "Sintetizador Visual IA",
+      "subtitle": "Explore uma coleção curada de ativos gerados algoritmicamente. Fotorrealismo, tipografia perfeita e consistência estilística, orquestrados pelo nosso CMS soberano.",
+      "overlay_indicator": "RENDER AO VIVO • WEBGL 2.0",
+      "footer_prompt": "Engenharia de Prompts Avançada",
+      "footer_upscaling": "Upscaling 8K e Otimização",
+      "items": {
+        "neon-typography": {
+          "title": "Tipografia Neon e Cristal",
+          "description": "Renderização 3D tipográfica com tubos de neon."
+        },
+        "editorial-fashion": {
+          "title": "Moda Editorial",
+          "description": "Composição de alta moda com texturas fotorrealistas."
+        },
+        "tech-badge": {
+          "title": "Insígnia de Titânio",
+          "description": "Fotografia macro de produto com acabamento escovado."
+        },
+        "transparent-gadget": {
+          "title": "Hardware Transparente",
+          "description": "Visualização de engenharia de um dispositivo futurista."
+        },
+        "luxury-perfume": {
+          "title": "Vidraria de Luxo",
+          "description": "Fotografia publicitária com iluminação de borda."
+        },
+        "concept-car": {
+          "title": "Conceito Automotivo",
+          "description": "Detalhe abstrato de faróis com fibra de carbono."
+        },
+        "concrete-workspace": {
+          "title": "Espaço Minimalista",
+          "description": "Design de interiores com texturas de concreto bruto."
+        },
+        "cyberpunk-street": {
+          "title": "Atmosfera Cyberpunk",
+          "description": "Fotografia noturna com iluminação volumétrica."
+        },
+        "abstract-geometry": {
+          "title": "Geometria Paramétrica",
+          "description": "Arquitetura abstrata branca contra céu azul."
+        },
+        "fluid-shapes": {
+          "title": "Fluidos Iridescentes",
+          "description": "Simulação 3D de metal líquido com dispersão."
+        },
+        "mechanical-insect": {
+          "title": "Inseto Mecânico",
+          "description": "Macro fotografia steampunk de alta precisão."
+        },
+        "neural-network": {
+          "title": "Arte de Rede Neural",
+          "description": "Visualização abstrata de fluxos de dados."
+        }
+      }
+    }
+  },
+  "footer": {
+    "newsletter_title": "Junte-se ao Ecossistema",
+    "newsletter_placeholder": "Seu endereço de e-mail",
+    "newsletter_button": "Inscrever-se",
+    "column_nav_title": "Navegação",
+    "column_services_title": "Serviços",
+    "column_legal_title": "Legal",
+    "rights_reserved": "© 2025 Todos os direitos reservados.",
+    "made_by": "Forjado por Raz Podestá | MetaShark Tech"
+  },
+  "language_switcher": {
+    "label": "Idioma",
+    "en-US": "English",
+    "es-ES": "Español",
+    "pt-BR": "Português"
+  },
+  "not_found": {
+    "title": "Página Não Encontrada",
+    "description": "Parece que você se aventurou em território indefinido. A rota que você procura não existe nesta versão da matrix.",
+    "cta_button": "Retornar à Base",
+    "error_code": "ERR_ROUTE_MISSING • SYSTEM_ID_404"
+  },
+  "server_error": {
+    "title": "Falha no Sistema",
+    "description": "Uma anomalia crítica foi detectada no núcleo. Nossas sentinelas automatizadas foram notificadas e os protocolos de recuperação estão em andamento.",
+    "retry_button": "Tentar Novamente",
+    "home_button": "Evacuação de Emergência (Início)"
+  },
+  "maintenance": {
+    "title": "Atualização do Sistema em Andamento",
+    "description": "Estamos implementando melhorias arquitetônicas no ecossistema. O acesso está temporariamente restrito para garantir a integridade dos dados.",
+    "estimated_return": "Retorno esperado: Em breve."
+  },
+  "quien_soy": {
+    "page_title": "Quem Sou Eu | Raz Podestá - Arquiteto de Ecossistemas Digitais",
+    "page_description": "Descubra a fusão de duas décadas de engenharia de software de elite com uma visão criativa impulsionada por IA, projetada para construir ativos digitais de alto desempenho.",
+    "intro_title": "O Arquiteto por Trás da Máquina",
+    "intro_subtitle": "Meu nome é Raz Podestá. E meu propósito é transformar sua visão em um ativo digital de alto desempenho.",
+    "act_i": {
+      "title": "Ato I: A Fundação do Engenheiro",
+      "description": "Por mais de 20 anos, minha carreira foi forjada na casa de máquinas da tecnologia: arquitetura de sistemas backend, data business e análise de dados. Esta base em engenharia de sistemas não é apenas o meu passado; é a garantia de que cada projeto que construo hoje nasce sobre fundações inabaláveis, projetadas para escala e resiliência."
+    },
+    "act_ii": {
+      "title": "Ato II: A Virada Estratégica",
+      "description": "Eu entendi que o mercado não precisava de mais código, mas de soluções holísticas que integrassem a excelência técnica com uma estratégia de marca e uma experiência de usuário cativante. Este foi o meu ponto de virada: a decisão de me tornar independente para fundir o rigor de um engenheiro com a visão de um arquiteto criativo."
+    },
+    "act_iii": {
+      "title": "Ato III: O Arsenal Soberano",
+      "description": "Para materializar essa visão, forjei meu próprio arsenal. 'LIA Legacy', minha IA copiloto soberana, não apenas acelera radicalmente o desenvolvimento, mas atua como uma co-autora estratégica em cada solução. Paralelamente, minha metodologia 'ES' garante um ciclo de vida de desenvolvimento de alta velocidade e clareza, o que se traduz em uma redução drástica da dívida técnica para meus clientes."
+    },
+    "act_iv": {
+      "title": "Ato IV: A Filosofia do Terreno Digital",
+      "description": "Minha filosofia é simples: eu não construo 'sites', eu construo 'terrenos digitais'. Cada projeto começa com uma fundação arquitetônica robusta (um monorepo Nx) preparada para um crescimento ilimitado. Isso significa que, quando você investe em uma solução comigo, não está comprando uma casa; está adquirindo um terreno preparado para construir um arranha-céu. A escalabilidade não é uma ideia para o futuro; é o ponto de partida."
+    },
+    "act_v": {
+      "title": "Ato V: O Arsenal de Crescimento",
+      "description": "A criatividade e a tecnologia só fazem sentido se impulsionam resultados. É por isso que meu trabalho abrange todo o espectro da conversão: desde o design de funis de marketing e vendas, até a criação de conteúdo de alta qualidade e o desenvolvimento de Progressive Web Apps (PWAs) que dominam a experiência móvel. Sou um construtor full-stack e um parceiro estratégico na modernização e avaliação de projetos tecnológicos."
+    }
+  },
+  "mission_vision": {
+    "mission_title": "Nossa Missão",
+    "mission_description": "Orquestrar o ciclo de vida completo da conversão digital. Forjamos ecossistemas inteligentes e soberanos que unificam a estratégia de marca, a criação de experiências e a otimização contínua, transformando o marketing de um jogo de adivinhação em uma ciência de crescimento previsível.",
+    "vision_title": "Nossa Visão: O Volante de Crescimento",
+    "vision_subtitle": "Nossa visão é ser a força motriz de um novo paradigma: a web como um ecossistema vivo e auto-otimizado, onde cada interação alimenta um volante de crescimento perpétuo (growth flywheel).",
+    "vision_pillars": [
+      {
+        "title": "Entender",
+        "description": "Não apenas capturamos métricas; alcançamos uma observabilidade holística. Integramos dados qualitativos e quantitativos para construir um perfil de visitante dinâmico, entendendo o 'porquê' por trás de cada 'o quê'."
+      },
+      {
+        "title": "Adaptar-se",
+        "description": "As plataformas que construímos não são estáticas. São entidades vivas que utilizam a inteligência artificial para se adaptar e evoluir harmonicamente, personalizando a experiência em tempo real para atender às necessidades de cada usuário."
+      },
+      {
+        "title": "Maximizar",
+        "description": "A conversão não é um evento, é uma ciência. Nosso ecossistema utiliza os insights gerados para alimentar um ciclo de otimização contínua, garantindo que cada ativo e cada campanha se tornem inerentemente mais eficazes ao longo do tempo, maximizando os objetivos de negócio."
+      }
+    ]
+  },
+  "blog_page": {
+    "page_title": "Blog | Raz Podestá - Ecossistemas Digitais e Estratégia",
+    "page_description": "Explore artigos sobre arquitetura de software, desenvolvimento frontend, inteligência artificial e estratégia digital.",
+    "featured_title": "Artigo em Destaque",
+    "all_posts_title": "Todos os Artigos",
+    "read_more_cta": "Leia Mais"
+  },
+  "contact_page": {
+    "page_title": "Contato | Raz Podestá",
+    "page_description": "Entre em contato para discutir seu próximo projeto. Vamos conversar sobre como podemos construir juntos um ativo digital de elite.",
+    "title": "Vamos Iniciar uma Conversa",
+    "subtitle": "Estou disponível para discutir novas colaborações, projetos ou simplesmente para trocar ideias sobre tecnologia e estratégia. Use o formulário abaixo para me enviar uma mensagem direta."
+  },
+  "design_system_page": {
+    "page_title": "Sistema de Design | Raz Podestá",
+    "page_description": "Explore os componentes, tokens de design e a filosofia visual que constroem a interface deste portfólio.",
+    "title": "Sistema de Design",
+    "subtitle": "Um olhar transparente sobre os blocos de construção visuais e funcionais deste ecossistema digital.",
+    "construction_notice": "Esta seção está atualmente em construção. Em breve, você poderá explorar aqui a paleta de cores, a hierarquia tipográfica e a biblioteca de componentes React que dão vida a este site."
+  },
+  "cocreation_page": {
+    "page_title": "Co-criação | Raz Podestá",
+    "page_description": "Descubra meu framework de colaboração para transformar ideias em ativos digitais de alto desempenho.",
+    "title": "Framework de Co-criação",
+    "subtitle": "Meu processo de colaboração com você, desde a concepção da ideia até a implantação e otimização contínua.",
+    "construction_notice": "Esta seção está atualmente em construção. Aqui detalharei minha metodologia de trabalho, fases do projeto e como seremos parceiros para garantir o sucesso da sua visão."
+  },
+  "legal": {
+    "privacy_policy": {
+      "title": "Política de Privacidade",
+      "last_updated": "12 de Novembro de 2025",
+      "content": [
+        {
+          "heading": "1. Introdução",
+          "body": "Bem-vindo ao meu portfólio. Sua privacidade é de extrema importância. Esta política detalha quais dados pessoais são coletados e como são utilizados."
+        },
+        {
+          "heading": "2. Dados que Coletamos",
+          "body": "Para o widget de visitante, coletamos dados de geolocalização anônimos através de APIs públicas (IP-API, Open-Meteo) para personalizar a experiência. Para a inscrição na newsletter, utilizamos o Supabase Auth, que pode envolver o uso de cookies para gerenciar sua sessão. Não vendemos nem compartilhamos seus dados com terceiros."
+        }
+      ]
+    },
+    "terms_of_service": {
+      "title": "Termos de Serviço",
+      "last_updated": "12 de Novembro de 2025",
+      "content": [
+        {
+          "heading": "1. Aceitação dos Termos",
+          "body": "Ao utilizar este site, você concorda em cumprir estes termos e condições de uso. O conteúdo e os projetos aqui exibidos são de minha propriedade intelectual, salvo indicação em contrário."
+        },
+        {
+          "heading": "2. Uso do Site",
+          "body": "Este site é fornecido 'como está' para fins informativos e profissionais. Não é permitido o uso de seu conteúdo para fins comerciais sem consentimento explícito prévio. É proibida qualquer tentativa de interromper ou comprometer a segurança do site."
+        }
+      ]
+    }
+  },
+  "curriculum": {
+    "page_title": "Currículo de Raz Podestá",
+    "page_description": "Currículo profissional de Raz Podestá, Arquiteto de Ecossistemas Digitais e Desenvolvedor Full-Stack.",
+    "print_button": "Imprimir",
+    "printable_footer": "CURRÍCULO DESENVOLVIDO POR RAZ PODESTÁ - VERSÃO PARA IMPRESSÃO 2025",
+    "header": {
+      "name": "Raz Podestá",
+      "title": "Arquiteto de Ecossistemas Digitais | Desenvolvedor Full-Stack | IA",
+      "phone": "Whatsapp +55 (48) 9212-3079",
+      "email": "razpodesta@gmail.com",
+      "linkedin": "linkedin.com/in/razpodesta",
+      "location": "Florianópolis, SC, Brasil"
+    },
+    "summary": {
+      "title": "Resumo Profissional",
+      "content": "Arquiteto de software multidisciplinar com mais de 20 anos de experiência, especializado na criação de 'cérebros digitais inteligentes' em vez de simples websites. Minha filosofia é fundir uma profunda engenharia de sistemas com uma visão estratégica de produto e uma paixão pela UX para construir ativos digitais escaláveis, resilientes e de alto desempenho que impulsionam resultados de negócio mensuráveis. Eu não construo sites; construo ecossistemas soberanos projetados para crescer."
+    },
+    "experience": {
+      "title": "Experiência",
+      "items": [
+        {
+          "role": "Arquiteto de Ecossistemas Digitais & Fundador",
+          "company": "MetaShark Tech",
+          "period": "2020 - Presente",
+          "location": "Florianópolis, Brasil",
+          "duties": [
+            "Projeto e desenvolvimento de arquiteturas de software baseadas em monorepos (Nx) para projetos complexos.",
+            "Implementação de CMS Headless soberanos e APIs GraphQL com Apollo Server, NestJS e Sequelize.",
+            "Criação de Progressive Web Apps (PWA) de alto desempenho com Next.js, TypeScript e Tailwind CSS.",
+            "Desenvolvimento de 'LIA Legacy', uma IA copiloto orquestradora para acelerar o ciclo de vida do desenvolvimento de software."
+          ]
+        },
+        {
+          "role": "Líder Técnico & Arquiteto de Software",
+          "company": "Diversas Consultorias de Tecnologia",
+          "period": "2000 - 2020",
+          "location": "América Latina",
+          "duties": [
+            "Liderança de equipes de desenvolvimento em projetos de grande escala para os setores financeiro, varejo e mídia.",
+            "Otimização de bancos de dados SQL e NoSQL, alcançando melhorias de desempenho de até 300%.",
+            "Implementação de pipelines de Integração Contínua e Implantação Contínua (CI/CD), reduzindo o time-to-market em 50%.",
+            "Mentoria e treinamento de desenvolvedores, melhorando a qualidade do código e a produtividade da equipe."
+          ]
+        }
+      ]
+    },
+    "education": {
+      "title": "Formação Acadêmica",
+      "items": [
+        {
+          "degree": "Engenharia em Informática e Gestão",
+          "university": "Universidade de Ciências da Tecnologia (UCIT)",
+          "period": "2002 - 2006",
+          "location": "Santiago, Chile"
+        },
+        {
+          "degree": "Direito",
+          "university": "Universidade do Chile",
+          "period": "1994 - 1998",
+          "location": "Santiago, Chile"
+        }
+      ]
+    },
+    "skills_section": {
+      "title": "Habilidades & Stack Tecnológico",
+      "categories": [
+        {
+          "title": "Frontend",
+          "skills": [
+            "TypeScript",
+            "React",
+            "Next.js",
+            "Vue.js",
+            "Svelte",
+            "Tailwind CSS",
+            "Framer Motion",
+            "Three.js"
+          ]
+        },
+        {
+          "title": "Backend",
+          "skills": [
+            "Node.js",
+            "NestJS",
+            "Python",
+            "GraphQL",
+            "REST APIs",
+            "Go"
+          ]
+        },
+        {
+          "title": "Bancos de Dados",
+          "skills": [
+            "PostgreSQL",
+            "MongoDB",
+            "Redis",
+            "SQL Server"
+          ]
+        },
+        {
+          "title": "DevOps & Git",
+          "skills": [
+            "Git",
+            "Jest",
+            "CI/CD",
+            "GitHub Actions"
+          ]
+        },
+        {
+          "title": "Inteligência Artificial & Blockchain",
+          "skills": [
+            "LangChain",
+            "TensorFlow",
+            "PyTorch",
+            "Solidity",
+            "Smart Contracts"
+          ]
+        },
+        {
+          "title": "E-commerce & Marketing",
+          "skills": [
+            "Shopify",
+            "WooCommerce",
+            "PrestaShop",
+            "VTEX",
+            "Meta Ads",
+            "Google Ads"
+          ]
+        }
+      ]
+    },
+    "methodologies": {
+      "title": "Metodologias & Princípios",
+      "items": [
+        "Arquitetura por Manifesto",
+        "Scrum",
+        "SOLID",
+        "DRY",
+        "CI/CD",
+        "Desenvolvimento Mobile-First"
+      ]
+    },
+    "hobbies": {
+      "title": "Hobbies & Interesses",
+      "content": "Composição musical assistida por IA, exploração de novas arquiteturas de software e o estudo da filosofia por trás de sistemas complexos."
+    },
+    "call_to_action": {
+      "title": "Vamos Construir Juntos",
+      "content": "Minha paixão é transformar visões ambiciosas em realidade digital. Se você tem um projeto em mente ou busca um parceiro estratégico para levar sua plataforma ao próximo nível, adoraria ouvir sua visão e explorar se podemos criar juntos um software de qualidade que perdure e escale."
+    }
+  },
+  "technologies_page": {
+    "page_title": "Tecnologias & Stack | Raz Podestá",
+    "page_description": "Explore o universo completo de tecnologias, linguagens e ferramentas disponíveis no meu arsenal de desenvolvimento.",
+    "title": "Arsenal Tecnológico",
+    "subtitle": "Um índice exaustivo de cada ferramenta, linguagem e framework disponível para construir sua próxima solução digital.",
+    "search_placeholder": "Buscar tecnologia, linguagem ou ferramenta...",
+    "load_more_button": "Carregar Mais Tecnologias",
+    "showing_results": "Exibindo {count} tecnologias",
+    "visit_official": "Site Oficial",
+    "category_all": "Todas",
+    "category_frontend": "Frontend",
+    "category_backend": "Backend",
+    "category_devops": "DevOps & Cloud",
+    "category_ai": "IA & Dados",
+    "category_design": "Design",
+    "category_other": "Outros",
+    "library_help_btn": "Ajuda da Biblioteca",
+    "library_help_title": "Recurso de Arquitetura",
+    "library_help_desc": "Este índice centralizado facilita a seleção de tecnologias para novos projetos, garantindo consistência visual e acesso rápido às fontes de verdade técnica.",
+    "btn_docs": "Documentação dos Ícones",
+    "btn_repo": "Repositório GitHub",
+    "modal_install_title": "Instalação da Biblioteca",
+    "modal_usage_title": "Implementação",
+    "modal_close": "Fechar",
+    "scroll_top": "Rolar para Cima",
+    "scroll_bottom": "Rolar para Baixo",
+    "view_details": "Ver Detalhes"
+  },
+  "lucide_page": {
+    "page_title": "Iconografia Lucide | Raz Podestá",
+    "page_description": "Explore a coleção completa de ícones Lucide disponíveis no sistema de design.",
+    "header_title": "Universo Lucide",
+    "header_subtitle": "Uma coleção de ícones SVG bonitos e consistentes para interfaces modernas.",
+    "search_placeholder": "Buscar ícone por nome...",
+    "load_more_button": "Carregar Mais Ícones",
+    "showing_results": "Exibindo {count} de {total} ícones",
+    "visit_official": "Ver Documentação",
+    "copy_import": "Copiar JSX",
+    "category_all": "Todos",
+    "view_details": "Ver Detalhes",
+    "modal_install_title": "Instalação da Biblioteca",
+    "modal_usage_title": "Implementação",
+    "modal_close": "Fechar",
+    "scroll_top": "Rolar para Cima",
+    "scroll_bottom": "Rolar para Baixo",
+    "library_help_btn": "Ajuda da Biblioteca",
+    "library_help_title": "Recurso de Arquitetura",
+    "library_help_desc": "Este índice centralizado facilita a seleção de ícones para novos projetos.",
+    "btn_docs": "Documentação dos Ícones",
+    "btn_repo": "Repositório GitHub"
+  },
+  "visitor_hud": {
+    "label_visitor_info": "INFORMAÇÃO DO VISITANTE",
+    "label_ip_visitor": "I.P. VISITANTE",
+    "footer_credits": "Componente criado por Raz Podestá - MetaShark Tech",
+    "status_calibrating": "CALIBRANDO...",
+    "status_error": "SINAL PERDIDO",
+    "label_location": "LOCALIZAÇÃO",
+    "label_weather": "CLIMA",
+    "weather_sunny": "ENSOLARADO",
+    "weather_rainy": "CHUVOSO",
+    "weather_cloudy": "NUBLADO",
+    "label_time": "HORA LOCAL",
+    "coords_format": "COORDENADAS"
+  },
+  "profile_page": {
+    "page_title": "Meu Perfil | Raz Podestá",
+    "welcome_title": "Santuário Digital",
+    "level_label": "Nível Atual",
+    "xp_label": "Experiência",
+    "inventory_title": "Inventário de Artefatos",
+    "empty_inventory_message": "Seu inventário está vazio. Explore o ecossistema para descobrir artefatos."
+  },
+  "project_details": {
+    "landing-pages-de-conversion": {
+      "id": "landing-pages-de-conversion",
+      "title": "Landing Pages de Alta Conversão",
+      "subtitle": "Engenharia de Persuasão na Velocidade da Luz",
+      "introduction": {
+        "heading": "O Monorepo como Motor de Crescimento",
+        "body": "Esta não é uma simples página estática. É um ativo digital forjado dentro de um ecossistema de Monorepo Nx, projetado para escalar sem limites técnicos. Ao desacoplar a interface da lógica, garantimos tempos de carregamento instantâneos (LCP < 0.8s) e uma arquitetura pronta para integrar testes A/B no nível Edge sem atrito."
+      },
+      "tech_stack": [
+        "Next.js 15 (SSG)",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "React Hook Form",
+        "Zod Validation"
+      ],
+      "backend_architecture": {
+        "title": "Supabase: Captura de Leads Soberana",
+        "description": "Infraestrutura Serverless para gestão de dados sem latência.",
+        "features": [
+          "Edge Functions para processamento de formulários",
+          "Validação de dados em tempo real",
+          "Webhooks para integração com CRM"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Internacionalização Total",
+          "detail": "Suporte nativo para 127 idiomas com detecção de IP."
+        },
+        {
+          "name": "Análise Comportamental",
+          "detail": "Mapas de calor e gravação de sessões integrados."
+        }
+      ],
+      "ui_sections": [
+        "Hero de Alto Impacto",
+        "Prova Social Dinâmica",
+        "Grid de Benefícios",
+        "Formulário Inteligente",
+        "FAQ Accordion",
+        "CTA Flutuante"
+      ],
+      "branding": {
+        "font_heading": "Clash Display",
+        "font_body": "Satoshi",
+        "primary_color": "#7c3aed",
+        "layout_style": "minimal"
+      }
+    },
+    "ecommerce-de-autor": {
+      "id": "ecommerce-de-autor",
+      "title": "E-Commerce Headless & Composable",
+      "subtitle": "Vendas sem Atrito, Experiência de Marca Total",
+      "introduction": {
+        "heading": "Arquitetura de Comércio Escalável",
+        "body": "Construído sobre os princípios de Composable Commerce dentro do nosso Monorepo. Separamos o frontend da lógica de inventário para oferecer experiências de compra instantâneas. Pronto para lidar com picos de tráfego massivos (Black Friday) graças à infraestrutura Serverless e cache inteligente no Edge."
+      },
+      "tech_stack": [
+        "Next.js (SSR/ISR)",
+        "Zustand (Carrinho Persistente)",
+        "Stripe API",
+        "Radix UI",
+        "React Query"
+      ],
+      "backend_architecture": {
+        "title": "Orquestração de Pedidos com Supabase",
+        "description": "Banco de dados Postgres em tempo real para gestão de estoque.",
+        "features": [
+          "Sincronização de inventário em tempo real (Websockets)",
+          "Autenticação segura de clientes",
+          "Triggers de banco de dados para emails transacionais"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Busca Algolia/MeiliSearch",
+          "detail": "Resultados instantâneos e tolerantes a erros de digitação."
+        },
+        {
+          "name": "Auth Shield",
+          "detail": "Segurança biométrica (Passkeys) para login de clientes."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "Personalização de compras impulsionada por IA.",
+        "capabilities": [
+          "Recomendações de produtos preditivas",
+          "Chatbot de suporte pré-venda"
+        ]
+      },
+      "ui_sections": [
+        "Vitrine Dinâmica",
+        "Filtros Avançados",
+        "Quick View Modal",
+        "Checkout Otimizado",
+        "Histórico de Pedidos"
+      ],
+      "branding": {
+        "font_heading": "Cabinet Grotesk",
+        "font_body": "Inter",
+        "primary_color": "#0ea5e9",
+        "layout_style": "corporate"
+      }
+    },
+    "showrooms-corporativos": {
+      "id": "showrooms-corporativos",
+      "title": "Showroom Corporativo Imersivo",
+      "subtitle": "Projeção de Autoridade B2B Global",
+      "introduction": {
+        "heading": "Identidade Digital Soberana",
+        "body": "Um ecossistema digital projetado para inspirar confiança e autoridade. Graças ao Monorepo, compartilhamos componentes de design (Design System) entre múltiplas verticais da empresa, garantindo consistência de marca absoluta enquanto mantemos a flexibilidade para inovar na apresentação visual."
+      },
+      "tech_stack": [
+        "Next.js 15",
+        "React Three Fiber (3D)",
+        "GSAP ScrollTrigger",
+        "WebGL Shaders"
+      ],
+      "backend_architecture": {
+        "title": "CMS Headless Empresarial",
+        "description": "Gestão de conteúdo corporativo desacoplada.",
+        "features": [
+          "Funções RBAC (Admin/Editor/Viewer)",
+          "Pipeline de aprovação de conteúdo",
+          "API GraphQL federada"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Multi-Tenant",
+          "detail": "Infraestrutura preparada para hospedar múltiplas marcas do grupo sob um mesmo código."
+        },
+        {
+          "name": "Lead Scoring",
+          "detail": "Qualificação automática de prospects B2B baseada em interação."
+        }
+      ],
+      "ui_sections": [
+        "Vídeo Hero 4K",
+        "Timeline Corporativo",
+        "Mapa de Presença Global",
+        "Visualizador de Produto 3D",
+        "Investor Relations Hub"
+      ],
+      "branding": {
+        "font_heading": "Playfair Display",
+        "font_body": "Lato",
+        "primary_color": "#1e293b",
+        "layout_style": "immersive"
+      }
+    },
+    "plataformas-hoteleras": {
+      "id": "plataformas-hoteleras",
+      "title": "Hospitality & Booking Engine",
+      "subtitle": "Gestão de Reservas em Tempo Real",
+      "introduction": {
+        "heading": "Disponibilidade Sincronizada",
+        "body": "Mais do que um site, é um motor de operações. Aproveitamos o poder do Node.js no backend do Monorepo para gerenciar concorrência e evitar overbooking. A arquitetura permite escalar de um hotel boutique para uma cadeia internacional sem reescrever o núcleo."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Date-fns",
+        "Mapbox GL",
+        "PostgreSQL",
+        "Redis (Caching)"
+      ],
+      "backend_architecture": {
+        "title": "Motor de Disponibilidade Supabase",
+        "description": "Lógica complexa de datas e preços no banco de dados.",
+        "features": [
+          "Bloqueio otimista de quartos",
+          "Procedimentos armazenados para cálculo de tarifas",
+          "Webhooks de pagamento seguros"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Geração de Vouchers PDF",
+          "detail": "Renderização de documentos on-the-fly com React-PDF."
+        },
+        {
+          "name": "Sistema de Fidelidade",
+          "detail": "Pontos e recompensas gerenciados em Blockchain privada."
+        }
+      ],
+      "ui_sections": [
+        "Busca de Disponibilidade",
+        "Galeria de Quartos",
+        "Experiências Locais",
+        "Painel de Hóspede",
+        "Integração de Avaliações"
+      ],
+      "branding": {
+        "font_heading": "Cinzel",
+        "font_body": "Montserrat",
+        "primary_color": "#c084fc",
+        "layout_style": "editorial"
+      }
+    },
+    "comunidades-online": {
+      "id": "comunidades-online",
+      "title": "Comunidade Digital & Assinatura",
+      "subtitle": "Interação em Tempo Real e Conteúdo Exclusivo",
+      "introduction": {
+        "heading": "Infraestrutura Social Escalável",
+        "body": "Construímos espaços digitais vivos. Usando WebSockets e a camada de tempo real do Supabase dentro do nosso Monorepo, facilitamos interações instantâneas (chat, notificações) que escalam horizontalmente. Tudo sob um sistema de autenticação robusto e funções granulares."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Supabase Realtime",
+        "TipTap (Editor)",
+        "SWR",
+        "WebSockets"
+      ],
+      "backend_architecture": {
+        "title": "Backend Social em Tempo Real",
+        "description": "Gestão de eventos e presença de usuários.",
+        "features": [
+          "Canais de assinatura ao vivo",
+          "Row Level Security para privacidade estrita",
+          "Moderação automática"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Gamificação (Protocolo 33)",
+          "detail": "Sistema de níveis, insígnias e recompensas integrado."
+        },
+        {
+          "name": "Newsletter Automatizada",
+          "detail": "Resumos semanais gerados automaticamente."
+        }
+      ],
+      "ui_sections": [
+        "Feed de Atividade",
+        "Fóruns de Discussão",
+        "Diretório de Membros",
+        "Chat Privado",
+        "Dashboard de Assinatura"
+      ],
+      "branding": {
+        "font_heading": "Space Grotesk",
+        "font_body": "DM Sans",
+        "primary_color": "#10b981",
+        "layout_style": "minimal"
+      }
+    },
+    "plataformas-ong": {
+      "id": "plataformas-ong",
+      "title": "ONGs & Impacto Social",
+      "subtitle": "Transparência e Arrecadação de Fundos",
+      "introduction": {
+        "heading": "Tecnologia para Mudança",
+        "body": "A confiança é a moeda de troca. Utilizamos a imutabilidade da arquitetura moderna e a integração com APIs de pagamento recorrente para maximizar as doações. O Monorepo permite implantar rapidamente 'landing pages de campanha' que herdam a segurança e o design da plataforma principal."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Recharts (Visualização)",
+        "Stripe Donations",
+        "React Markdown"
+      ],
+      "backend_architecture": {
+        "title": "Rastreabilidade de Impacto",
+        "description": "Banco de dados auditável e gestão de CRM.",
+        "features": [
+          "Registro imutável de doações",
+          "Gestão de banco de dados de voluntários",
+          "API pública de transparência"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Rastreabilidade Blockchain",
+          "detail": "Prova criptográfica do destino dos fundos."
+        },
+        {
+          "name": "Acessibilidade AAA",
+          "detail": "Conformidade estrita WCAG 2.1 para inclusão total."
+        }
+      ],
+      "ui_sections": [
+        "Storytelling de Impacto",
+        "Termômetro de Doações",
+        "Portal do Doador",
+        "Mapa de Projetos",
+        "Relatórios Anuais Interativos"
+      ],
+      "branding": {
+        "font_heading": "Merriweather",
+        "font_body": "Open Sans",
+        "primary_color": "#f59e0b",
+        "layout_style": "editorial"
+      }
+    },
+    "portafolios-creativos": {
+      "id": "portafolios-creativos",
+      "title": "Portfólio Criativo Autoral",
+      "subtitle": "A Galeria Digital Definitiva",
+      "introduction": {
+        "heading": "Performance Visual Sem Compromissos",
+        "body": "Projetado para artistas que exigem qualidade. Implementamos técnicas avançadas de carregamento progressivo de imagens e transições de página suaves (SPA feel) sobre uma arquitetura SSG. O Monorepo garante que seu portfólio não seja apenas bonito, mas tecnicamente perfeito aos olhos do Google."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Framer Motion (Page Transitions)",
+        "Lenis Scroll",
+        "Cloudinary / Imgix"
+      ],
+      "backend_architecture": {
+        "title": "Gestor de Ativos Digitais (DAM)",
+        "description": "API otimizada para entrega de mídia pesada.",
+        "features": [
+          "Transformação de imagens on-the-fly",
+          "Suporte para streaming de vídeo 4K",
+          "Cache agressivo em CDN"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Modo Escuro/Claro Semântico",
+          "detail": "Adaptação total da atmosfera visual."
+        },
+        {
+          "name": "Navegação Experimental",
+          "detail": "Interfaces não lineares e exploratórias."
+        }
+      ],
+      "ui_sections": [
+        "Grid Masonry",
+        "Lightbox Imersivo",
+        "About Me Interativo",
+        "Diário de Processos",
+        "Contato Minimalista"
+      ],
+      "branding": {
+        "font_heading": "Syne",
+        "font_body": "Manrope",
+        "primary_color": "#ec4899",
+        "layout_style": "brutalist"
+      }
+    },
+    "revistas-digitales": {
+      "id": "revistas-digitales",
+      "title": "Publicação Digital High-End",
+      "subtitle": "Conteúdo Editorial em Escala",
+      "introduction": {
+        "heading": "SEO e Legibilidade Massiva",
+        "body": "Uma plataforma editorial construída para velocidade e indexação. Usamos Incremental Static Regeneration (ISR) para servir conteúdo fresco sem sacrificar o desempenho do site estático. A arquitetura modular permite injetar publicidade ou paywalls de forma cirúrgica sem afetar a experiência de leitura."
+      },
+      "tech_stack": [
+        "Next.js (ISR)",
+        "MDX",
+        "Algolia Search",
+        "Integração com Newsletter"
+      ],
+      "backend_architecture": {
+        "title": "CMS API Soberana",
+        "description": "Gestão editorial centralizada.",
+        "features": [
+          "Modelagem de dados flexível com JSONB",
+          "Suporte multi-autor",
+          "API de sindicação de conteúdo (RSS/JSON)"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Paywall Inteligente",
+          "detail": "Lógica de acesso baseada em assinatura ou micropagamentos."
+        },
+        {
+          "name": "Suporte AMP",
+          "detail": "Versões aceleradas para Google Discover."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "Assistente editorial inteligente.",
+        "capabilities": [
+          "Geração de resumos TL;DR",
+          "Etiquetagem automática de conteúdo",
+          "Tradução neural para 5 idiomas"
+        ]
+      },
+      "ui_sections": [
+        "Capa Editorial",
+        "Artigo Imersivo",
+        "Sidebar Inteligente",
+        "Arquivo por Categorias",
+        "Popup de Newsletter"
+      ],
+      "branding": {
+        "font_heading": "Bodoni Moda",
+        "font_body": "Lora",
+        "primary_color": "#be123c",
+        "layout_style": "editorial"
+      }
+    },
+    "fashion-wear-de-lujo": {
+      "id": "fashion-wear-de-lujo",
+      "title": "Fashion Wear & Luxury",
+      "subtitle": "Experiência de Marca Sensorial",
+      "introduction": {
+        "heading": "Vanguarda Estética e Técnica",
+        "body": "Onde a moda encontra o código. Usamos WebGL e Shaders personalizados para criar texturas digitais que quase se pode tocar. Dentro do Monorepo, esta aplicação empurra os limites do navegador, oferecendo uma experiência 'App-like' fluida e visualmente deslumbrante."
+      },
+      "tech_stack": [
+        "Next.js",
+        "Three.js / React Three Fiber",
+        "WebGL Shaders",
+        "Lenis Smooth Scroll"
+      ],
+      "backend_architecture": {
+        "title": "Estoque de Alta Frequência",
+        "description": "Sincronização global de estoque de luxo.",
+        "features": [
+          "Gestão de drops e lançamentos limitados",
+          "Lista de espera automatizada",
+          "Integração com ERPs de moda"
+        ]
+      },
+      "elite_options": [
+        {
+          "name": "Provador Virtual (AR)",
+          "detail": "Prova de acessórios via webcam e realidade aumentada."
+        },
+        {
+          "name": "Video Commerce",
+          "detail": "Compra direta sobre passarelas em vídeo."
+        }
+      ],
+      "ai_features": {
+        "enabled": true,
+        "description": "Estilista pessoal virtual.",
+        "capabilities": [
+          "Recomendação de looks baseada em estilo visual",
+          "Busca visual de produtos similares"
+        ]
+      },
+      "ui_sections": [
+        "Vídeo Hero Full-Screen",
+        "Lookbook Interativo",
+        "Ficha de Produto Cinematográfica",
+        "História da Coleção",
+        "Checkout Exclusivo"
+      ],
+      "branding": {
+        "font_heading": "Italiana",
+        "font_body": "Tenor Sans",
+        "primary_color": "#000000",
+        "layout_style": "immersive"
+      }
+    }
+  }
+}
